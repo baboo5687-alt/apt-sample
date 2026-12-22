@@ -646,8 +646,9 @@
     .g-cap{left:18px;right:18px;bottom:16px}
     .g-cap h3{font-size:18px}
     .gallery-note{margin-top:10px;text-align:left;font-size:11px}
-    .type-tabs{margin-top:30px;gap:8px}
-    .type-tab{padding:12px 22px;font-size:14px}
+    .type-tabs{margin-top:30px;gap:6px}
+    .type-tab{padding:11px 18px;font-size:13.5px;gap:6px}
+    .type-tab small{font-size:9.5px;letter-spacing:.06em}
     .type-panel{margin-top:16px;grid-template-columns:1fr;gap:12px}
     .plan-box{min-height:0;padding:52px 12px 34px;border-radius:16px}
     .plan-badge{top:16px;left:16px}
@@ -1263,7 +1264,7 @@
     });
     /* ocean band */
     out += '<rect x="20" y="274" width="420" height="26" rx="13" fill="url(#oceanGrad)"/>';
-    out += '<path d="M60 287c8 5 16 5 24 0s16-5 24 0M180 287c8 5 16 5 24 0s16-5 24 0M300 287c8 5 16 5 24 0s16-5 24 0" stroke="#B8DAF5" stroke-width="1.3" fill="none" opacity=".7" stroke-linecap="round"/>';
+    out += '<path d="M44 287c8 5 16 5 24 0s16-5 24 0M368 287c8 5 16 5 24 0s16-5 24 0" stroke="#B8DAF5" stroke-width="1.3" fill="none" opacity=".7" stroke-linecap="round"/>';
     out += '<text x="230" y="291" text-anchor="middle" font-size="10" font-weight="700" fill="#DCEBF8" letter-spacing="4" font-family="Pretendard, Noto Sans KR, sans-serif">OCEAN VIEW · 바다 조망</text>';
     document.getElementById('planSvg').innerHTML = out;
   }
